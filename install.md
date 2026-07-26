@@ -23,7 +23,7 @@ how comfortable you are with the command line.
 ### 2. Clone & configure
 
 ```bash
-git clone https://github.com/<your-org>/SynapseLearn.git
+git clone https://github.com/miyasajid19/SynapseLearn.git
 cd SynapseLearn
 
 cp .env.example .env
