@@ -1,11 +1,11 @@
-# SynapseLearn
+# SaviraNous
 
 > A local-first AI learning companion — vector memory over your notes, an
 > Ollama-backed chat agent, and a desktop UI that runs on your own machine.
 
 This repository is the **distribution bundle**: a small set of files that gets
-you from "fresh machine" to "running SynapseLearn" with either a Docker stack
-or the bundled Windows installer.
+you from a fresh machine to a running **SaviraNous** installation with either
+a Docker stack or the bundled Windows installer.
 
 If you are looking for the source code (backend FastAPI service + Electron
 frontend + build tooling), see the development repository.
@@ -32,9 +32,9 @@ on demand — see [install.md](install.md) for the rest.
 
 ### Quick start — Windows
 
-Download the latest installer from the [Releases](../../releases) page
-(`releases/SynapseLearn Setup 1.0.0.exe`) and run it. The installer bundles
-everything except the model weights, which are pulled on first launch.
+Download the latest SaviraNous Windows installer from the
+[Releases](../../releases) page and run it. The installer bundles everything
+except the model weights, which are pulled on first launch.
 
 ---
 
@@ -47,17 +47,16 @@ everything except the model weights, which are pulled on first launch.
 ├── install.md           ← detailed install / troubleshooting guide
 ├── docker-compose.yml   ← the Docker Compose stack
 ├── .env.example         ← copy to `.env` and fill in secrets
-└── releases/
-    └── SynapseLearn Setup 1.0.0.exe   ← Windows installer
+└── releases/            ← optional local distribution of the Windows installer
 ```
 
-The `releases/` folder exists so the installer can be shipped from this same
-repo if you prefer not to use GitHub Releases. For public distribution we
-recommend uploading it to GitHub Releases instead and ignoring `releases/`
-locally (just add it to `.gitignore`).
+The `releases/` folder can be used to distribute the installer from this
+repository. For public distribution, we recommend uploading the installer to
+GitHub Releases instead and ignoring local release binaries (for example, by
+adding `releases/` to `.gitignore`).
 
 ---
 
 ## License
 
-[MIT](LICENSE) © SynapseLearn Contributors.
+MIT © SaviraNous Contributors.
