@@ -1,0 +1,11 @@
+[submodule "SaviraNous-backend"]
+	path = SaviraNous-backend
+	url = https://github.com/miyasajid19/SaviraNous-backend.git
+
+[submodule "SaviraNous-frontend"]
+	path = SaviraNous-frontend
+	url = https://github.com/miyasajid19/SaviraNous-frontend.git
+
+[submodule "SaviraNous-extension"]
+	path = SaviraNous-extension
+	url = https://github.com/miyasajid19/SaviraNous-extension.git
